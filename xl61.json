@@ -2,26 +2,6 @@
   "profile": "xl61",
   "items": [
     {
-      "id": "hr-342485",
-      "brand": "Bianchi",
-      "title": "Bianchi Via Nirone 7 105, 2024 - storlek 59",
-      "price": 13990,
-      "loc": "Stockholm",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/bianchi-via-nirone-7-105-2024-storlek-59.342485/",
-      "size": "59 cm"
-    },
-    {
-      "id": "hr-347527",
-      "brand": "Bianchi",
-      "title": "Bianchi Oltre XR1",
-      "price": 17500,
-      "loc": "Värmland",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/bianchi-oltre-xr1.347527/",
-      "size": "XL"
-    },
-    {
       "id": "25562127",
       "brand": "Canyon",
       "title": "Canyon landsvägscykel Xl 28\" unisex",
@@ -42,16 +22,6 @@
       "size": "XL"
     },
     {
-      "id": "28638174",
-      "brand": "Canyon",
-      "title": "Canyon Endurace CF 7 XXL inkl Wahoo smart Trainer",
-      "price": 21000,
-      "loc": "Tollarp",
-      "src": "Blocket",
-      "url": "https://www.blocket.se/recommerce/forsale/item/28638174",
-      "size": "XL"
-    },
-    {
       "id": "27917285",
       "brand": "Trek",
       "title": "Trek landsvägscykel 60 cm 28”/700c unisex",
@@ -60,17 +30,9 @@
       "src": "Blocket",
       "url": "https://www.blocket.se/recommerce/forsale/item/27917285",
       "size": "60 cm"
-    },
-    {
-      "id": "hr-350451",
-      "brand": "Trek",
-      "title": "Trek Emonda ALR5",
-      "price": 14500,
-      "loc": "Skåne",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/trek-emonda-alr5.350451/",
-      "size": "XL"
     }
   ],
-  "errors": []
+  "errors": [
+    "happyride: HTTP Error 403: Forbidden"
+  ]
 }

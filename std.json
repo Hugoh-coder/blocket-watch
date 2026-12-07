@@ -82,26 +82,6 @@
       "size": "L"
     },
     {
-      "id": "hr-351644",
-      "brand": "Canyon",
-      "title": "Canyon speedmax CF SLX",
-      "price": 15000,
-      "loc": "Stockholm",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/canyon-speedmax-cf-slx.351644/",
-      "size": "L"
-    },
-    {
-      "id": "28638174",
-      "brand": "Canyon",
-      "title": "Canyon Endurace CF 7 XXL inkl Wahoo smart Trainer",
-      "price": 21000,
-      "loc": "Tollarp",
-      "src": "Blocket",
-      "url": "https://www.blocket.se/recommerce/forsale/item/28638174",
-      "size": "XL"
-    },
-    {
       "id": "27578992",
       "brand": "Specialized",
       "title": "Specialized tarmac L herr samt pedaler med wattmätning",
@@ -109,36 +89,6 @@
       "loc": "Luleå",
       "src": "Blocket",
       "url": "https://www.blocket.se/recommerce/forsale/item/27578992",
-      "size": "L"
-    },
-    {
-      "id": "hr-351059",
-      "brand": "Specialized",
-      "title": "Specialized Roubaix Sport 56 size",
-      "price": 23500,
-      "loc": "Västra Götaland",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/specialized-roubaix-sport-56-size.351059/",
-      "size": "L"
-    },
-    {
-      "id": "hr-346620",
-      "brand": "Specialized",
-      "title": "Specialized Tarmac SL7 Comp",
-      "price": 27000,
-      "loc": "Gävleborg",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/specialized-tarmac-sl7-comp.346620/",
-      "size": "L"
-    },
-    {
-      "id": "hr-349164",
-      "brand": "Trek",
-      "title": "Trek Domane AL5 Gen4",
-      "price": 15000,
-      "loc": "Västra Götaland",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/trek-domane-al5-gen4.349164/",
       "size": "L"
     },
     {
@@ -160,17 +110,9 @@
       "src": "Blocket",
       "url": "https://www.blocket.se/recommerce/forsale/item/28103032",
       "size": "58 cm"
-    },
-    {
-      "id": "hr-331802",
-      "brand": "Trek",
-      "title": "Trek Domane Koppenberg – Race Shop Limited build",
-      "price": 25500,
-      "loc": "Dalarna",
-      "src": "Happyride",
-      "url": "https://happyride.se/annonser/trek-domane-koppenberg-race-shop-limited-build.331802/",
-      "size": "L"
     }
   ],
-  "errors": []
+  "errors": [
+    "happyride: HTTP Error 403: Forbidden"
+  ]
 }
